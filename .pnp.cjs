@@ -1675,17 +1675,17 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-s3-cli", [\
-      ["npm:0.6.126", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-s3-cli-npm-0.6.126-43933299b9-d40f095f58.zip/node_modules/@goldstack/template-s3-cli/",\
+      ["npm:0.6.127", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-s3-cli-npm-0.6.127-f3a357a729-99f7080411.zip/node_modules/@goldstack/template-s3-cli/",\
         "packageDependencies": [\
           ["@goldstack/template-s3", "npm:0.5.102"],\
-          ["@goldstack/template-s3-cli", "npm:0.6.126"],\
+          ["@goldstack/template-s3-cli", "npm:0.6.127"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-docker", "npm:0.4.54"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-package-config", "npm:0.4.56"],\
-          ["@goldstack/utils-s3-deployment", "npm:0.5.89"],\
+          ["@goldstack/utils-s3-deployment", "npm:0.5.90"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@goldstack/utils-template", "npm:0.4.55"],\
           ["@goldstack/utils-terraform", "npm:0.4.106"],\
@@ -1803,14 +1803,14 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-s3-deployment", [\
-      ["npm:0.5.89", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-s3-deployment-npm-0.5.89-9ac8ec0ddf-8635debe7b.zip/node_modules/@goldstack/utils-s3-deployment/",\
+      ["npm:0.5.90", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-s3-deployment-npm-0.5.90-8a0cc8bdf8-2221b45a9f.zip/node_modules/@goldstack/utils-s3-deployment/",\
         "packageDependencies": [\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
           ["@goldstack/utils-aws-cli", "npm:0.4.86"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-docker", "npm:0.4.54"],\
-          ["@goldstack/utils-s3-deployment", "npm:0.5.89"],\
+          ["@goldstack/utils-s3-deployment", "npm:0.5.90"],\
           ["@goldstack/utils-sh", "npm:0.5.52"]\
         ],\
         "linkType": "HARD"\
@@ -7611,7 +7611,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@aws-sdk/client-s3", "npm:3.1175.0"],\
           ["@goldstack/template-s3", "npm:0.5.102"],\
-          ["@goldstack/template-s3-cli", "npm:0.6.126"],\
+          ["@goldstack/template-s3-cli", "npm:0.6.127"],\
           ["@smithy/smithy-client", "npm:4.15.2"],\
           ["@smithy/types", "npm:4.20.0"],\
           ["@swc/core", "virtual:153a6ee2540420d11dedf703e54be098fa7be1fd17e2289d59fc0fd5f39ca53b37c2ee24d1d5fd8126a1c888b007d44997dc2c14edfef07345a62a9a8c61f52e#npm:1.16.30"],\
