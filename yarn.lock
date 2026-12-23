@@ -1140,11 +1140,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-s3-cli@npm:0.6.127":
-  version: 0.6.127
-  resolution: "@goldstack/template-s3-cli@npm:0.6.127"
+"@goldstack/template-s3-cli@npm:0.6.128":
+  version: 0.6.128
+  resolution: "@goldstack/template-s3-cli@npm:0.6.128"
   dependencies:
-    "@goldstack/template-s3": "npm:0.5.102"
+    "@goldstack/template-s3": "npm:0.5.103"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-docker": "npm:0.4.54"
     "@goldstack/utils-log": "npm:0.3.44"
@@ -1153,20 +1153,20 @@ __metadata:
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
   bin:
     template: ./bin/template
     template-s3: ./bin/template
-  checksum: 10/99f70804115f975bd69ee9393d48a2eeb81baf0cf9ca1ace1e604ad3b2f3b0008a9e75daafead361c9d2abf994411591ed3eb77ef316a6399006d622759604da
+  checksum: 10/74f1ef08cd1d74d730eabad0214015e271a20491813c8dc3ab75c54bf43a7d60c0729e389b917c79a569fac9d5e3ff4077ca3d33bdae728235ff78c65f765c76
   languageName: node
   linkType: hard
 
-"@goldstack/template-s3@npm:0.5.102":
-  version: 0.5.102
-  resolution: "@goldstack/template-s3@npm:0.5.102"
+"@goldstack/template-s3@npm:0.5.103":
+  version: 0.5.103
+  resolution: "@goldstack/template-s3@npm:0.5.103"
   dependencies:
     "@aws-sdk/client-s3": "npm:^3.1175.0"
     "@aws-sdk/credential-providers": "npm:^3.1175.0"
@@ -1179,12 +1179,12 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
     mock-aws-s3-v3: "npm:6.1.24"
     source-map-support: "npm:^0.5.21"
-  checksum: 10/c95ba41334035c577eff4abbc3920ad31c518da6e79e40b1c0388787d1414a092a8e79edba7a5d45b9ba23f2e4a74af8ee599d8e418ab875a38d08538f0e44ec
+  checksum: 10/e8efa58b1d926e2c4ac5112ef08472fd35c62f27e5569d0c644e3e70c3bd5d0ec7aa3439191dad7e8671d795ae9d65df9bf2bc5abca8badeeeb25f4b6c5fe7f1
   languageName: node
   linkType: hard
 
@@ -1323,9 +1323,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform-aws@npm:0.4.111":
-  version: 0.4.111
-  resolution: "@goldstack/utils-terraform-aws@npm:0.4.111"
+"@goldstack/utils-terraform-aws@npm:0.4.112":
+  version: 0.4.112
+  resolution: "@goldstack/utils-terraform-aws@npm:0.4.112"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/client-s3": "npm:^3.1175.0"
@@ -1336,14 +1336,14 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-  checksum: 10/3b169879d585e021670453a0a0c180449f3a56ca8f99ef6ad9fa9362bd19c8a8fe24585671944c2a7cb82fe18927458aed093277bbd2a208ef0396aa38d8c370
+    "@goldstack/utils-terraform": "npm:0.4.107"
+  checksum: 10/09c251f2dc74b9a5b962d4adff3c48910f6463e9a0a9255528cd4a459ef76591c0e88cdedb6538dd109573a48c57c7ddc381ccc2109ed79cb61ae660a19d6dc2
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform@npm:0.4.106":
-  version: 0.4.106
-  resolution: "@goldstack/utils-terraform@npm:0.4.106"
+"@goldstack/utils-terraform@npm:0.4.107":
+  version: 0.4.107
+  resolution: "@goldstack/utils-terraform@npm:0.4.107"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1355,7 +1355,7 @@ __metadata:
     dotenv: "npm:^17.3.1"
     json-stable-stringify: "npm:^1.0.1"
     yargs: "npm:^17"
-  checksum: 10/4c78bd8a6a3d3250cff7c64f3b56b9d209387818226cd971eef98157f08a8930976a0b92f87440396eacc40b62e7d9bca58f5e4d6ba8fc7a0d637b6b073ee6b9
+  checksum: 10/9cccd4227a2956156e1a43a055aa3b2fe11b8d5c4b8d9ea1e03db7c0e00cf9d006574cdb16775d03274b5bde963b160382e65c26cc6ae24d4733aec4ee0460c8
   languageName: node
   linkType: hard
 
@@ -6344,8 +6344,8 @@ __metadata:
   resolution: "s3-1@workspace:packages/s3-1"
   dependencies:
     "@aws-sdk/client-s3": "npm:^3.1175.0"
-    "@goldstack/template-s3": "npm:0.5.102"
-    "@goldstack/template-s3-cli": "npm:0.6.127"
+    "@goldstack/template-s3": "npm:0.5.103"
+    "@goldstack/template-s3-cli": "npm:0.6.128"
     "@smithy/smithy-client": "npm:^4.15.2"
     "@smithy/types": "npm:^4.20.0"
     "@swc/core": "npm:^1.16.30"
