@@ -10,9 +10,9 @@
       "awsUser": "goldstack-dev",
       "awsRegion": "us-west-2",
       "configuration": {
-        "bucketName": "goldstack-ci-test-s3-1798238912087"
+        "bucketName": "goldstack-ci-test-s3-1798276959856"
       },
-      "tfStateKey": "s3-1-prod-3615ccc4e92d3c51d5d3.tfstate"
+      "tfStateKey": "s3-1-prod-1fc0e73da7b419170321.tfstate"
     }
   ]
 }
